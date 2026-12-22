@@ -4,7 +4,7 @@ This repository contains a [Pterodactyl egg](https://pterodactyl.io/) to effortl
 
 ## Installation
 
-Simply download the [`egg-laracord.json`](https://raw.githubusercontent.com/laracord/pterodactyl-egg/main/egg-laracord.json) file located in this repository and import it to your Pterodactyl nests.
+Simply download the [`egg-laracord.json`](https://raw.githubusercontent.com/laracord/egg/main/egg-laracord.json) file located in this repository and import it to your Pterodactyl nests.
 
 When creating a server using the Laracord egg, you can set the IP allocation to `127.0.0.1` with any port.
 
