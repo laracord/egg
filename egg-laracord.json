@@ -20,7 +20,7 @@
         "files": "{}",
         "startup": "{\n    \"done\": \"Successfully booted\",\n    \"userInteraction\": []\n}",
         "logs": "{}",
-        "stop": "^SIGKILL"
+        "stop": "exit"
     },
     "scripts": {
         "installation": {
